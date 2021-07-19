@@ -10,7 +10,11 @@ $trans_id = ''; //returned by the payment gateway
 $state = $state->setAuthorized()->setTransactionId($trans_id);
 
 //you can also set it up on instantiation
-$state = new TransactionState(['transaction_id' => '', 'failed' => true, 'error_message' => 'Example Message']);
+$state = new TransactionState([
+    'transaction_id' => '', 
+    'failed' => true, 
+    'error_message' => 'Example Message'
+]);
 ```
 
 ### Authorized Payment

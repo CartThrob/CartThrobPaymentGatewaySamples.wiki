@@ -1,6 +1,7 @@
 With only few exceptions, all payment methods that interact with your remote payment gateway will have to return an instance of `CartThrob\Transactions\TransactionState`. Below is the implementation for the various use cases. 
 
 ### Basic Use
+Note that all Payment Requests should include a transaction ID from the remote Gateway as well as being set to their status. This is to allow debugging and a paper trail on all requests. 
 ```php
 use CartThrob\Transactions\TransactionState;
 
@@ -15,11 +16,10 @@ return $state;
 You can also set it up on instantiation:
 ```php
 return new TransactionState([
-    'transaction_id' => '', 
+    'transaction_id' => '', //from remote gateway
     'failed' => true, 
     'error_message' => 'Example Message'
 ]);
 ```
 
 ### Authorized Payment
-fdsa

@@ -1,0 +1,1 @@
+If your Gateway makes use of the `createToken` method (something that's required for use in Subscriptions), you'll have to use the `CartThrob_token` object.  

@@ -24,3 +24,19 @@ return new TransactionState([
 ```
 
 ### Authorized Payment
+```php
+$state = new TransactionState();
+$trans_id = ''; //returned by the payment gateway
+$state->setAuthorized()->setTransactionId($trans_id);
+
+return $state;
+```
+
+### Failed Payment
+```php
+$state = new TransactionState();
+$trans_id = ''; //returned by the payment gateway
+$state->setFailed()->setTransactionId($trans_id);
+
+return $state;
+```

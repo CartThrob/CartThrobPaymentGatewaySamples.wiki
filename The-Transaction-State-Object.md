@@ -40,3 +40,57 @@ $state->setFailed()->setTransactionId($trans_id);
 
 return $state;
 ```
+
+### Declined Payment
+```php
+$state = new TransactionState();
+$trans_id = ''; //returned by the payment gateway
+$state->setDeclined()->setTransactionId($trans_id);
+
+return $state;
+```
+
+### Expired Payment
+```php
+$state = new TransactionState();
+$trans_id = ''; //returned by the payment gateway
+$state->setExpired()->setTransactionId($trans_id);
+
+return $state;
+```
+
+### Canceled Payment
+```php
+$state = new TransactionState();
+$trans_id = ''; //returned by the payment gateway
+$state->setCanceled()->setTransactionId($trans_id);
+
+return $state;
+```
+
+### Processing Payment
+```php
+$state = new TransactionState();
+$trans_id = ''; //returned by the payment gateway
+$state->setProcessing()->setTransactionId($trans_id);
+
+return $state;
+```
+
+### Pending Payment
+```php
+$state = new TransactionState();
+$trans_id = ''; //returned by the payment gateway
+$state->setPending()->setTransactionId($trans_id);
+
+return $state;
+```
+
+### Failed Payment
+```php
+$state = new TransactionState();
+$trans_id = ''; //returned by the payment gateway
+$state->setFailed()->setTransactionId($trans_id);
+
+return $state;
+```

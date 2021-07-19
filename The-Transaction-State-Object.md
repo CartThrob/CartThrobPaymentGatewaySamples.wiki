@@ -4,7 +4,14 @@ With only few exceptions, all payment methods that interact with your remote pay
 ```php
 use CartThrob\Transactions\TransactionState;
 
+//fluent use
 $state = new TransactionState();
 $trans_id = ''; //returned by the payment gateway
-return $state->setAuthorized()->setTransactionId($trans_id);
+$state = $state->setAuthorized()->setTransactionId($trans_id);
+
+//you can also set it up on instantiation
+$state = new TransactionState(['transaction_id' => '', 'failed' => true, 'error_message' => 'Example Message']);
 ```
+
+### Authorized Payment
+fdsa

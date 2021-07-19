@@ -7,12 +7,14 @@ use CartThrob\Transactions\TransactionState;
 //fluent use
 $state = new TransactionState();
 $trans_id = ''; //returned by the payment gateway
-$state = $state->setAuthorized()->setTransactionId($trans_id);
+$state->setAuthorized()->setTransactionId($trans_id);
+
+return $state;
 ```
 
 You can also set it up on instantiation:
 ```php
-$state = new TransactionState([
+return new TransactionState([
     'transaction_id' => '', 
     'failed' => true, 
     'error_message' => 'Example Message'

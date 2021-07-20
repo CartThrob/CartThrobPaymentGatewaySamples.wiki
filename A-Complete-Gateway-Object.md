@@ -120,7 +120,7 @@ $settings = [
 
 The above will add a custom form onto the CartThrob Payments Settings page. 
 
-### The Fields Property
+### The Fields Properties
 
 This is just an array of field names to generate for your Checkout form when using the `{gateway_fields}` tag. 
 
@@ -146,5 +146,22 @@ $fields = [
      'shipping_country_code',
      'phone',
      'email_address',
+     'card_type',
+     'credit_card_number',
+     'CVV2',
+     'expiration_year',
+     'expiration_month',
  ];
+```
+
+#### The nameless_fields Property
+For security, you can set specific fields to not be named, thus preventing them from being sent to the server. 
+
+```php
+$nameless_fields = [
+    'credit_card_number',
+    'CVV2',
+    'expiration_year',
+    'expiration_month',
+];
 ```

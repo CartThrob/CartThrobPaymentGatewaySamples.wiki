@@ -9,6 +9,14 @@ If you need more complex logic, here's the complete Payment Gateway API:
 
 `fields` A simple array of the fields to output on the Checkout form when using the `{gateway_fields)` tag
 
+`nameless_fields` An array of the fields to output on the Checkout form when using the `{gateway_fields)` tag that will not have a name parameter (useful for security from certain gateways like Stripe and Authorize.net)
+
+`required_fields` A simple array of the required fields needed by the Gateway
+
+`hidden` An array of any form fields to include in the generated form that are of the 'hidden' type
+
+`embedded_fields` Arbitrary HTML input to include with the generated form
+
 ### Methods 
 
 `charge($creditCardNumber)` Handles processing the credit card number for payment

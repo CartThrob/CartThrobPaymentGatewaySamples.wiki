@@ -35,6 +35,12 @@ class Cartthrob_sample_gateway extends Cartthrob_payment_gateway
 
     public $fields = [];
 
+    public $nameless_fields = [];
+
+    public $required_fields = [];
+
+    public $embedded_fields = '';
+
     public function charge($creditCardNumber): \CartThrob\Transactions\TransactionState
     {
 

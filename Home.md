@@ -11,6 +11,6 @@ At the core, a CartThrob Payment Gateway is simply an [ExpressionEngine Extensio
 It really is as simple as:
 ```php 
 <?php
-ee()->lang->load('cartthrob_sample_gateway', $idiom = '', $return = false, $add_suffix = true, $alt_path = __DIR__ . '/');
+ee()->lang->load('cartthrob_sample_gateway', '', false, true, __DIR__ . '/');
 ee('cartthrob:PluginService')->register(Cartthrob_sample_gateway::class);
 ```

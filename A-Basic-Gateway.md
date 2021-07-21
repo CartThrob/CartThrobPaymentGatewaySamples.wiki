@@ -23,9 +23,3 @@ class Cartthrob_sample_gateway extends Cartthrob_payment_gateway
 
 Once you have the above ready, you just need to wrap it up in an ExpressionEngine Extension, call some magic to register your fancy new Payment Gateway, 
 and you're off to the races. 
-
-```php 
-<?php
-ee()->lang->load('cartthrob_sample_gateway', $idiom = '', $return = false, $add_suffix = true, $alt_path = __DIR__ . '/');
-ee('cartthrob:PluginService')->register(Cartthrob_sample_gateway::class);
-```

@@ -14,3 +14,6 @@ It really is as simple as:
 ee()->lang->load('cartthrob_sample_gateway', '', false, true, __DIR__ . '/');
 ee('cartthrob:PluginService')->register(Cartthrob_sample_gateway::class);
 ```
+
+#### The Driver Object
+This is where things get a little more involved. While a simple Driver can be done in [under 10 lines](https://github.com/CartThrob/CartThrobPaymentGatewaySamples/wiki/A-Basic-Gateway), for complicated flows, you'll have to set it up accordingly. CartThrob does attempt to handle the heavy lifting on the most popular paradigms (embedded forms, offsite payments, etc) but you'll have to implement the Driver accordingly to do so.

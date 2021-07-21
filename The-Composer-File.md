@@ -18,7 +18,6 @@ While not 100% required, it's recommended that you use [Composer](https://getcom
     ]
   },
   "require": {
-    "omnipay/dummy": "^3.0"
   }
 }
 ``` 

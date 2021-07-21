@@ -7,7 +7,7 @@ this repository contains multiple branches with different use cases and examples
 ### The Basics
 At the core, a CartThrob Payment Gateway is simply an [ExpressionEngine Extension](https://docs.expressionengine.com/latest/development/extensions.html) and a [CartThrob Gateway Driver](https://github.com/CartThrob/CartThrobPaymentGatewaySamples/wiki/A-Complete-Gateway-Object) rolled into one. The ExpressionEngine add-on loads the Gateway Driver and informs CartThrob about it so it's ready for use. 
 
-### The ExpressionEngine Extension
+#### The ExpressionEngine Extension
 It really is as simple as:
 ```php 
 <?php

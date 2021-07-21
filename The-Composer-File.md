@@ -1,4 +1,4 @@
-While not 100% required, it's recommended that you use Composer to setup your auto loading. 
+While not 100% required, it's recommended that you use [Composer](https://getcomposer.org/) to setup your auto loading and handle dependency needs. 
 
 ####
 ```json

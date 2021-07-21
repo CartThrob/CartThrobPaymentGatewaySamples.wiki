@@ -5,7 +5,7 @@ this repository contains multiple branches with different use cases and examples
 > Note that the Payment Gateway Driver structure is identical between those shipped with CartThrob and custom Gateways. This means you can use the existing Drivers for reference on how to implement certain features.
 
 ### The Basics
-At the core, a CartThrob Payment Gateway is simply an [ExpressionEngine Extension](https://docs.expressionengine.com/latest/development/extensions.html) and a [CartThrob Gateway Driver](https://github.com/CartThrob/CartThrobPaymentGatewaySamples/wiki/A-Complete-Gateway-Object) rolled into one. The ExpressionEngine add-on loads the Gateway Driver and informs CartThrob about it so it's ready for use. 
+At the core, a CartThrob Payment Gateway is simply an [ExpressionEngine Extension](https://docs.expressionengine.com/latest/development/extensions.html) and a [CartThrob Gateway Driver](https://github.com/CartThrob/CartThrobPaymentGatewaySamples/wiki/A-Complete-Gateway-Object) rolled into one. The ExpressionEngine add-on loads the Gateway Driver and informs CartThrob about it so it's ready for use and the Gateway driver does the heavy lifting of interacting with the remote Payment Gateway system(s). 
 
 #### The ExpressionEngine Extension
 It really is as simple as:

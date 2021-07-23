@@ -1,15 +1,24 @@
-It's a really good idea to setup your Payment Gateway to work with both Production and Live credentials especially if you plan to distribute or reuse your Gateway across multiple projects. You can do this with a couple changes to your Gateway quite easily:
+It's a really good idea to setup your Payment Gateway to work with both Production and Live credentials especially if you plan to distribute or reuse your Gateway across multiple projects. 
 
 ### Gateway Properties
-One convention CartThrob adheres to is to set the working data to Gateway object properties within the object contructer; below is how Stripe does it. 
+One convention CartThrob adheres to is to set the working data to Gateway object properties within the object contructer; below is how the Pay Trace driver does it:
 
 ```php
 public function __construct()
 {
-    $this->publishableKey = ($this->plugin_settings('mode') === 'live') ? $this->plugin_settings('api_key_live_publishable') : $this->plugin_settings('api_key_test_publishable');
-    $this->secretKey = ($this->plugin_settings('mode') === 'live') ? $this->plugin_settings('api_key_live_secret') : $this->plugin_settings('api_key_test_secret');
+if ($this->plugin_settings('mode') == 'test') {
+    $this->API_UserName = $this->plugin_settings('test_username');
+    $this->API_Password = $this->plugin_settings('test_password');
+    $this->testMode = true;
+} else {
+    $this->API_UserName = $this->plugin_settings('api_username');
+    $this->API_Password = $this->plugin_settings('api_password');
+    $this->testMode = false;
+}
 
-    $this->omnipayGateway = Omnipay::create('Stripe\\PaymentIntents');
-    $this->omnipayGateway->initialize(['apiKey' => $this->secretKey]);
+$this->API_Url = $this->plugin_settings('api_url');
+$this->integrator_id = $this->plugin_settings('integrator_id');
+
+$this->createClient();
 }
 ```

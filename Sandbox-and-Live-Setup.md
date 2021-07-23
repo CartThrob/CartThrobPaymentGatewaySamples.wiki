@@ -6,19 +6,19 @@ One convention CartThrob adheres to is to set the working data to Gateway object
 ```php
 public function __construct()
 {
-if ($this->plugin_settings('mode') == 'test') {
-    $this->API_UserName = $this->plugin_settings('test_username');
-    $this->API_Password = $this->plugin_settings('test_password');
-    $this->testMode = true;
-} else {
-    $this->API_UserName = $this->plugin_settings('api_username');
-    $this->API_Password = $this->plugin_settings('api_password');
-    $this->testMode = false;
-}
+	if ($this->plugin_settings('mode') == 'test') {
+	    $this->API_UserName = $this->plugin_settings('test_username');
+	    $this->API_Password = $this->plugin_settings('test_password');
+	    $this->testMode = true;
+	} else {
+	    $this->API_UserName = $this->plugin_settings('api_username');
+	    $this->API_Password = $this->plugin_settings('api_password');
+	    $this->testMode = false;
+	}
 
-$this->API_Url = $this->plugin_settings('api_url');
-$this->integrator_id = $this->plugin_settings('integrator_id');
+	$this->API_Url = $this->plugin_settings('api_url');
+	$this->integrator_id = $this->plugin_settings('integrator_id');
 
-$this->createClient();
+	$this->createClient();
 }
 ```

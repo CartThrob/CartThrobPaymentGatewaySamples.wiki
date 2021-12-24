@@ -6,34 +6,34 @@ CartThrob provides a number of methods to your Payment Gateway to make things ea
 
 The below methods are available to your Payment Gateway.
 
-### curlTransaction($url, $data, $header, $mode, $suppressErrors, $options) 
+**`curlTransaction($url, $data, $header, $mode, $suppressErrors, $options)`**
 
 Uses cURL to send and receive data to another server. Pass in the curl server address as a string, and send additional data as an array or
 query string as required by your processor. Most of the processor documentation does not specify whether a query string is required or
 not, some trial and error may be needed.
 
-### completePaymentOffsite($url, $offsiteData, $formSubmission)
+**`completePaymentOffsite($url, $offsiteData, $formSubmission)`**
 
 If you are going to be sending the user off-site for handling the rest of the transaction, add this function at the bottom of your
 charge() function.
 
-##### `$url`
+`$url`
 
 The payment gateway URL in which to send the visitor.
 
-##### `$offsiteData`
+`$offsiteData`
 
 Default: `array()`
 
 An array of all data that should be passed to the payment gateway. The data will be encoded based on the setting of `$formSubmission`.
 
-##### `$formSubmission`
+`$formSubmission`
 
 Default: `false`
 
 Determines whether to send the visitor to the next page via a 302 redirect (default) or a form submission.
 
-### getNotifyUrl($gateway, $method)
+**`getNotifyUrl($gateway, $method)`**
 
     $this->getNotifyUrl(ucfirst(get_class($this)), 'my_success_function');
 
@@ -49,33 +49,33 @@ additional order processing.
 NOTE: Some payment processors WILL NOT use URLs containing a query string (?ACT=etc). IF that's the case with your processor, please
 contact us for some sample methodology and code.
 
-### relaunchSession($sessionId)
+**`relaunchSession($sessionId)`**
 
 This will relaunch a dead session and allow you to access order data from the session using `$this->order('key')` This is only needed when a gateway needs to communicate with your site in the background or after your customer is no longer present. Generally, you will have to get the session from a `$_POST` variable or other method. This is best used when you can dynamically validate that the message is coming from your payment processor.
 
 ## Helper Functions
 
-### alpha2_country_code
+**`alpha2_country_code`**
 
 Convert a three character country code to its two character representionation (ex: USA &rarr; US)
 
-### split_url_string($data, $splitCharacter)
+**`split_url_string($data, $splitCharacter)`**
 
 Splits a URL encoded string into an array, (ex: `var1=cart&var2=throb` becomes `$transaction['var1']='cart';` and `$transaction['var2']='throb';`);
 
-### year2
+**`year2`**
 
 Convert a year to its two character representation (ex: 2004 &rarr; 04)
 
-### year4($year)
+**`year4($year)`**
 
 Convert a year to its four character representation (ex: 04 &rarr; 2004)
 
-### ee()->template_helper->fetch_template($template)
+**`ee()->template_helper->fetch_template($template)`**
 
 Fetches the contents of an existing template.
 
-### ee()->template_helper->fetch_and_parse($template, $data) 
+**`ee()->template_helper->fetch_and_parse($template, $data)`**
 
 Will parse [ExpressionEngine][ee] template code. You can optionally send an array of variables to parse as well.
 

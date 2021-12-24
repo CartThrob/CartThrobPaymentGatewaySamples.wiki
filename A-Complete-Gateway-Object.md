@@ -27,6 +27,8 @@ If you need more complex logic, here's the complete Payment Gateway API:
 
 `chargeToken($token, $customerId, $offsite)` Takes the provided Vault token and charges the amount stored in the `total()` method.
 
+`refundForm(): array` Returns a `shared/_form` array to append to the refund form. 
+
 ### Complete Object Prototype
 
 Here's a simple example of everything's laid out. 
@@ -67,6 +69,11 @@ class Cartthrob_sample_gateway extends Cartthrob_payment_gateway
     }
 
     public function chargeToken($token, $customerId, $offsite): \CartThrob\Transactions\TransactionState
+    {
+
+    }
+
+    public function refundForm(): array
     {
 
     }

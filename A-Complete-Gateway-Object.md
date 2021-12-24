@@ -27,7 +27,7 @@ If you need more complex logic, here's the complete Payment Gateway API:
 
 `chargeToken($token, $customerId, $offsite)` Takes the provided Vault token and charges the amount stored in the `total()` method.
 
-`refundForm(): array` Returns a `shared/_form` array to append to the refund form. 
+`refundForm(): array` Returns a <a href="https://docs.expressionengine.com/latest/development/shared-form-view.html">`shared/_form`</a> array to append to the refund form. 
 
 ### Complete Object Prototype
 
